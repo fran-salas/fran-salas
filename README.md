@@ -1,71 +1,27 @@
-<div align="center">
-  
-# 👋 Hi, I'm Fran Salas
+# Hi, I'm Fran Salas
 
-### AI/ML Engineer | Building & Deploying Intelligent Solutions
-Expertise in deploying end-to-end machine learning solutions for business applications. Background in engineering, technology management, and consulting with experience at ESA, Deloitte, and leading research institutions.\
-**Current Focus:** Production ML systems, NLP applications, and AI business solutions
+I'm an AI/ML engineer. I build AI systems for business, and small tools that solve problems I have myself.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fransalasgomez)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:francisco.salasgomez@outlook.com)
+## Tools you can use
 
-</div>
+**[Candela](https://github.com/fran-salas/fran-salas-candela-booknotes)**: a book notes app that works offline and keeps your notes on your own devices. [Try the demo](https://fran-salas.github.io/fran-salas-candela-booknotes/?demo)
 
+## In the workshop
 
+- **Garmin training sync:** sends a training plan from a spreadsheet to your watch, and brings the results back
+- **Dutch learning app:** structured lessons with listening, speaking and tests
+- **Project transcriber:** transcripts that get each project's names and jargon right
 
-## Tech Stack
+## Background
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+I've worked in engineering, technology management and consulting:
 
-### ML/DL Frameworks
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+- **European Space Agency**, Digital Officer (2024)
+- **TU Delft**, AI/ML Integration Engineer (2023–2024)
+- **Deloitte**, Digital Transformation Consultant (2021–2023)
 
+I mostly work in Python, with PyTorch, scikit-learn, SQL, AWS and Azure.
 
-### Cloud & Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+## Get in touch
 
-### Data & Analytics
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-
-
-<div align="center">
-
-
-
-</div>
-
-
-## Experience
-
-**European Space Agency** | Digital Officer (2024)\
-**TU Delft** | AI/ML Integration Engineer (2023-2024)\
-**Deloitte** | Digital Transformation Consultant (2021-2023)
-
-
-## Let's Connect
-
-I'm actively building my AI/ML portfolio and looking to collaborate. 
-
-- 💼 **LinkedIn:** [Francisco Salas Gómez](https://www.linkedin.com/in/fransalasgomez)
-- 📧 **Email:** [francisco.salasgomez@outlook.com](mailto:francisco.salasgomez@outlook.com)
-
----
-
-<div align="center">
-  
-
-![Profile Views](https://komarev.com/ghpvc/?username=fran-salas&color=blue&style=flat-square)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/fransalasgomez) · [Email](mailto:francisco.salasgomez@outlook.com)
