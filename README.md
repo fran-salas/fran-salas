@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Fran Salas
+# Hi, I'm Fran Salas
 
 ### AI agents · LLMs · Edge AI
 
@@ -11,17 +11,17 @@ Building tools for everyday use. If you think we can do something together, reac
 
 </div>
 
-## 🛠️ Tools you can use
+## Tools
 
 **[Candela](https://github.com/fran-salas/fran-salas-candela-booknotes)**: a book notes app that works offline and keeps your notes on your own devices. [Try the demo](https://fran-salas.github.io/fran-salas-candela-booknotes/?demo)
 
 <a href="https://fran-salas.github.io/fran-salas-candela-booknotes/?demo"><img src="https://raw.githubusercontent.com/fran-salas/fran-salas-candela-booknotes/main/docs/images/hero.png" alt="Candela showing a map of books by subject, and a book's notes on a phone" width="720"></a>
 
-## 🚧 In the workshop
+## WIP
 
-- ⌚ **Garmin training sync:** sends a training plan from a spreadsheet to your watch, and brings the results back
-- 🇳🇱 **Dutch learning app:** structured lessons with listening, speaking and tests
-- 🎙️ **Project transcriber:** transcripts that get each project's names and jargon right
+- ⌚ **Garmin training planner:** builds a training tracker and scheduler to your watch with widgets for phone and PC. Keeping it all private.
+- 🇳🇱 **Language learning app:** structured lessons with listening, speaking and tests
+- 🎙️ **Life transcriber** 
 
 ## 🧰 Languages and tools
 
