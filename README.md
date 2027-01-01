@@ -1,6 +1,8 @@
 # Hi, I'm Fran Salas
 
-I'm an AI/ML engineer. I build AI systems for business, and small tools that solve problems I have myself.
+Building tools for everyday use. If you think we can do something together, reach out.
+
+I work on AI agents, LLMs and edge AI.
 
 ## Tools you can use
 
@@ -14,11 +16,10 @@ I'm an AI/ML engineer. I build AI systems for business, and small tools that sol
 
 ## Background
 
-I've worked in engineering, technology management and consulting:
-
-- **European Space Agency**, Digital Officer (2024)
-- **TU Delft**, AI/ML Integration Engineer (2023–2024)
-- **Deloitte**, Digital Transformation Consultant (2021–2023)
+- **AI/ML engineering manager** (2026–present), coordinating an R&D consortium on edge AI
+- **TU Delft**, Technical Project Manager and AI Research Assistant (2024–2025). Built the search behind an LLM tool
+- **European Space Agency**, Automation Engineer, internship (2024). Built a recommendation system for a broker network across 12 countries
+- **Deloitte**, Quantitative Consultant (2021–2023)
 
 I mostly work in Python, with PyTorch, scikit-learn, SQL, AWS and Azure.
 
